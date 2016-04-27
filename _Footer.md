@@ -1,0 +1,1 @@
+&copy; Joshua V. Cardenzana, all rights reserved
