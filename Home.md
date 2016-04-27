@@ -18,3 +18,4 @@ Here are some descriptive links for the various executables included in this pac
   - [[cirs2obs]]: CIRS to Observed coordinates
   - [[cirs2gal]]: CIRS to Galactic coordinates
   - [[gal2cirs]]: Galactic to CIRS coordinates
+  - [[gal2obs]]: Galactic to Observed coordinates
