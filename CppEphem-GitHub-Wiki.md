@@ -1,5 +1,4 @@
-Welcome to the CppEphem wiki!
-
+#CppEphem#
 Below are some links to the various classes in this object:
 * [[CEBody]]
 * [[CECoordinates]]
