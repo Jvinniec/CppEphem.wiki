@@ -29,6 +29,10 @@ The following is an example for getting the observed position of the Crab nebula
 ```
 cirs2obs -R 83.6333 -D 22.0145 -X -73.9851 -Y 40.7589
 ```
+or 
+```
+cirs2obs --ra 83.6333 --dec 22.0145 --longitude -73.9851 --latitude 40.7589
+```
 **Output**
 ```
 ******************************************
