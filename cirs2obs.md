@@ -1,4 +1,5 @@
 #cirs2obs#
+Converts from CIRS coordinates (Earth centric RA,Dec) to observed coordinates (Altitude, Zenith angle). Altitude angle is also printed for those who prefer 'Altitude' over 'Zenith angle'.
 ###Options###
 REQUIRED OPTIONS
 
