@@ -37,20 +37,20 @@ gal2obs --glon 184.5518 --glat -5.7904 --longitude -73.9851 --latitude 40.7589
 ```
 **Output**
 ```
-******************************************
-* Results of CIRS -> Observed conversion *
-******************************************
+**********************************************
+* Results of GALACTIC -> Observed conversion *
+**********************************************
 Observed Coordinates (output)
-    Azimuth        : 271.768263 degrees
-    Zenith         : +56.972443 degrees
-    Altitude       : +33.027557 degrees
+    Azimuth        : 272.458116 degrees
+    Zenith         : +57.793155 degrees
+    Altitude       : +32.206845 degrees
 Galactic Coordinates (input)
     Gal. Longitude : 184.551800 degrees
     Gal. Latitude  : -5.790400 degrees
-    Julian Date    : 2457570.341863
+    Julian Date    : 2457570.344873
 Apparent Galactic Coordinates
-    Gal. Longitude : 184.549253
-    Gal. Latitude  : -5.741616
+    Gal. Longitude : 184.549139
+    Gal. Latitude  : -5.740064
 Observer Info
     Longitude      : -73.985100 deg
     Latitude       : +40.758900 deg
