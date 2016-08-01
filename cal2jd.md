@@ -3,8 +3,9 @@ Converts from gregorian calendar date (year, month, day) to Julian date. Note th
 
 ###USAGE###
 May be called in one of two ways:
-    1: cal2jd YYYYMMDD.<day fraction>
-    2: cal2jd <YYYY> <MM> <DD>.<day fraction>
+   1. cal2jd YYYYMMDD.\<day fraction>
+   2. cal2jd \<YYYY> \<MM> \<DD>.\<day fraction>
+
 RETURNED: Julian Date
 
 ###Example###
