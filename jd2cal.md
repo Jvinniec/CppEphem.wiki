@@ -21,6 +21,7 @@ or
 jd2cal 2457573.7 1
 ```
 **Output**
+
 Output using format ID = 0 (default)
 ```
 20160704.200000
