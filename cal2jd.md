@@ -1,6 +1,8 @@
 #cal2jd#
 Converts from gregorian calendar date (year, month, day) to Julian date. Note that the gregorian calendar date is expected to be in UTC time.
 
+See [[jd2cal]] for the reverse conversion.
+
 ###USAGE###
 May be called in one of two ways:
    1. cal2jd YYYYMMDD.\<day fraction>
