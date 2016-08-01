@@ -6,7 +6,7 @@ Below are some links to the various classes in this object:
 * [[CEObserver]]
 * [[CETime]]
 
-Here are some descriptive links for the various executables included in this package:
+Here are some descriptive links for the various executables that can be run from the command line included in this package:
 * Date conversion routines
   - [[cal2jd]]: Gregorian calendar to Julian date
   - [[cal2mjd]]: Gregorian calendar to modified Julian date
