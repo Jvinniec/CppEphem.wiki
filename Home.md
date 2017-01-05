@@ -1,5 +1,5 @@
 #CppEphem#
-Below are some links to the various classes in this object:
+Below are some links to the various classes in this project:
 * [[CEBody]]
 * [[CECoordinates]]
 * [[CEDate]]
