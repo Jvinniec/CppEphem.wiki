@@ -1,5 +1,6 @@
 #cirs2gal#
-Converts from CIRS coordinates (Earth centric RA,Dec) to Galactic coordinates (longitude, latitude). The 'apparent' RA,Dec coordinates (resulting from atmospheric affects on the light being observed) is also provided.
+Converts from CIRS coordinates (Earth centric RA,Dec) to Galactic coordinates (longitude, latitude).
+
 ###Usage###
 Called from the command line via:
 ```
