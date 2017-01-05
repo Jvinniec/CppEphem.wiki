@@ -14,15 +14,15 @@ ADDITIONAL OPTIONS:
 
 | Long form |short|Description|
 | ------------- |:---:| ------------------------------ |
-| --help,       | -h | Prints help text
-| --juliandate, | -j | Julian Date for query (default is current time)
+| --help        | -h | Prints help text
+| --juliandate  | -j | Julian Date for query (default is current time)
 | --elevation   | -e | Observer elevation (meters above sea-level, default=0.000000)
 | --humidity    | -r | Observer's relative humidity (0-1, default=0.000000)
-| --pressure,   | -p | Observer's atmospheric pressure (hPa, default=1013.250000)
-| --temperature,| -t | Observer's temperature (degrees Celsius, default=15.050000)
-| --wavelength, | -w | Wavelength of light being observed (micrometers, default=0.5)
-| --xpolar,     | -x | x-polar motion (default=0, best to leave alone)
-| --ypolar,     | -y | y-polar motion (default=0, best to leave alone)
+| --pressure    | -p | Observer's atmospheric pressure (hPa, default=1013.250000)
+| --temperature | -t | Observer's temperature (degrees Celsius, default=15.050000)
+| --wavelength  | -w | Wavelength of light being observed (micrometers, default=0.5)
+| --xpolar      | -x | x-polar motion (default=0, best to leave alone)
+| --ypolar      | -y | y-polar motion (default=0, best to leave alone)
 
 ###Example###
 The following is an example for getting the observed position of the Crab nebula as observed in Times Square in New York City:  
