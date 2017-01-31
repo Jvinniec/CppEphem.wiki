@@ -4,6 +4,7 @@ Below are some links to the various classes in this project:
 * [CECoordinates](http://jvinniec.github.io/CppEphem/documentation/html/classCECoordinates.html)
 * [CEDate](http://jvinniec.github.io/CppEphem/documentation/html/classCEDate.html)
 * [CEObserver](http://jvinniec.github.io/CppEphem/documentation/html/classCEObserver.html)
+* [CEPlanet](http://jvinniec.github.io/CppEphem/documentation/html/classCEPlanet.html)
 * [CETime](http://jvinniec.github.io/CppEphem/documentation/html/classCETime.html)
 
 Here are some descriptive links for the various executables that can be run from the command line included in this package:
