@@ -19,3 +19,5 @@ Here are some descriptive links for the various executables that can be run from
   - [[cirs2gal]]: CIRS to Galactic coordinates
   - [[gal2cirs]]: Galactic to CIRS coordinates
   - [[gal2obs]]: Galactic to Observed coordinates
+* Planet positions
+  - [[planetpositions]]: Current planet positions for a given observer (requires ncurses).
