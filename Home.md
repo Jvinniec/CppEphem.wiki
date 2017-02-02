@@ -21,4 +21,5 @@ Here are some descriptive links for the various executables that can be run from
   - [[gal2cirs]]: Galactic to CIRS coordinates
   - [[gal2obs]]: Galactic to Observed coordinates
 * Planet positions
+  - [[planetephem]]: Prints RA,Dec and Az,Alt coordinates for a planet from user specified values.
   - [[planetpositions]]: Current planet positions for a given observer (requires ncurses).
