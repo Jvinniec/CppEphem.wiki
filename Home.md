@@ -20,6 +20,9 @@ Here are some descriptive links for the various executables that can be run from
   - [[cirs2gal]]: CIRS to Galactic coordinates
   - [[gal2cirs]]: Galactic to CIRS coordinates
   - [[gal2obs]]: Galactic to Observed coordinates
+  - [[obs2cirs]]: Observed to CIRS (earth centric) coordinates
+  - [[obs2icrs]]: Observed to ICRS (solar system barycenter) coordinates
+  - [[obs2gal]]: Observed to Galactic coordinates
 * Planet positions
   - [[planetephem]]: Prints RA,Dec and Az,Alt coordinates for a planet from user specified values.
   - [[planetpositions]]: Current planet positions for a given observer (requires ncurses).
