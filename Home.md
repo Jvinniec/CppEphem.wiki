@@ -1,11 +1,14 @@
 #CppEphem#
 Below are some links to the various classes in this project:
-* [CEBody](http://jvinniec.github.io/CppEphem/documentation/html/classCEBody.html)
-* [CECoordinates](http://jvinniec.github.io/CppEphem/documentation/html/classCECoordinates.html)
-* [CEDate](http://jvinniec.github.io/CppEphem/documentation/html/classCEDate.html)
-* [CEObserver](http://jvinniec.github.io/CppEphem/documentation/html/classCEObserver.html)
-* [CEPlanet](http://jvinniec.github.io/CppEphem/documentation/html/classCEPlanet.html)
-* [CETime](http://jvinniec.github.io/CppEphem/documentation/html/classCETime.html)
+* [CEBody](http://jvinniec.github.io/CppEphem/documentation/html/classCEBody.html) - Abstract parent class for all celestial object classes:
+   * [CEPlanet](http://jvinniec.github.io/CppEphem/documentation/html/classCEPlanet.html) - Defines a planetary object, including its orbital and physical parameters (methods exist for the known planets).
+   * [CEStar](http://jvinniec.github.io/CppEphem/documentation/html/classCEStar.html) - Defines a star object.
+* [CECoordinates](http://jvinniec.github.io/CppEphem/documentation/html/classCECoordinates.html) - Handles all coordinate transformations and operations.
+* [CEDate](http://jvinniec.github.io/CppEphem/documentation/html/classCEDate.html) - Represents a specified date/time.
+   * [CETime](http://jvinniec.github.io/CppEphem/documentation/html/classCETime.html) - Mostly a utility class for getting the current time of day from CEDate.
+   * [CERunningDate](http://jvinniec.github.io/CppEphem/documentation/html/classCERunningDate.html) - Represents a "timer" or a running clock. By default CERunningDate represents the current time.
+* [CEObserver](http://jvinniec.github.io/CppEphem/documentation/html/classCEObserver.html) - Defines an observer (date and geographic position).
+* [CEObservation](http://jvinniec.github.io/CppEphem/documentation/html/classCEObservation.html) - Represents the observed coordinates based on observer information (CEObserver) and celestial object coordinates (CECoordinates).
 
 Here are some descriptive links for the various executables that can be run from the command line included in this package:
 * Date conversion routines
