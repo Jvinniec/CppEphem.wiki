@@ -1,14 +1,20 @@
-#Overview
+### Jump To:
+* [Overview](https://github.com/Jvinniec/CppEphem/wiki/planetephem#Overview)
+* [Example - Basic](http://jvinniec.github.io/CppEphem/documentation/html/planetephem_8cpp.html#Example-Basic)
+* [Example - Advanced](http://jvinniec.github.io/CppEphem/documentation/html/planetephem_8cpp.html#Overview)
+
+# Overview
 This page outlines the executable [planetephem](http://jvinniec.github.io/CppEphem/documentation/html/planetephem_8cpp.html) that provides the ephemeris for a planet over a user specified time interval.
 
-###Usage
+### Usage
 USAGE: `planetephem [options]`
 
-###Description
+### Description
 Returns the RA,Dec and observed Az,Alt coordinates for a given planet for a 
 given observer. 
 
-###AVAILABLE OPTIONS:
+### AVAILABLE OPTIONS:
+
 | Short   | LongOption  | Type  | Default    | Desciption 
 |-------  |-------------|-------|------------|------------
 |  -h     |--help       |<none> | <none>     | Prints out this help information. 
@@ -28,7 +34,7 @@ To run this script you will need to know the following bits of information:
 Additionally, more accurate results can be obtained by providing the following bits of information:
 * Your elevation (meters above sea level, defaults to 0.0 meters)
 
-##Example - Basic
+## Example - Basic
 For this example we will assume the observer is located in [Toulouse, France](https://tools.wmflabs.org/geohack/geohack.php?pagename=Toulouse&params=43.6045_N_1.444_E_type:city(466297)_region:FR-OCC):
 * Longitude: +1.444 degrees
 * Latitude : +43.605 degrees
@@ -117,7 +123,7 @@ As you can see, the default is to print out the planet's position every 30 minut
 * Az: Azimuth of the planet (north=0, east=90)
 * Alt: Altitude of the planet (degrees above the horizon)
 
-##Example - Advanced
+## Example - Advanced
 If you wanted instead to know the position of the planet on some other date, you can also supply the date using the `--startJD` option. For example, if you wanted to know the position starting on the Julian date "2457926.000000" (i.e. June 21, 2017 at 12:00pm UTC) I would have typed:
 ```bash
 planetephem --startJD=2457926.0 --planet=2 --longitude=1.444 --latitude=43.605 --elevation=150
