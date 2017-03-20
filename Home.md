@@ -1,4 +1,4 @@
-#CppEphem#
+# CppEphem
 Below are some links to the various classes in this project:
 * [CEBody](http://jvinniec.github.io/CppEphem/documentation/html/classCEBody.html) - Abstract parent class for all celestial object classes:
    * [CEPlanet](http://jvinniec.github.io/CppEphem/documentation/html/classCEPlanet.html) - Defines a planetary object, including its orbital and physical parameters (methods exist for the known planets).
