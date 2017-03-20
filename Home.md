@@ -1,4 +1,12 @@
 # CppEphem
+### Definitions
+Here are links to definitions of the various [[coordinate systems]] used:
+* [CIRS]()
+* [ICRS]()
+* [Galactic]()
+* [Observed]()
+* [Ecliptic]()
+### Class Index
 Below are some links to the various classes in this project:
 * [CEBody](http://jvinniec.github.io/CppEphem/documentation/html/classCEBody.html) - Abstract parent class for all celestial object classes:
    * [CEPlanet](http://jvinniec.github.io/CppEphem/documentation/html/classCEPlanet.html) - Defines a planetary object, including its orbital and physical parameters (methods exist for the known planets).
@@ -10,6 +18,7 @@ Below are some links to the various classes in this project:
 * [CEObserver](http://jvinniec.github.io/CppEphem/documentation/html/classCEObserver.html) - Defines an observer (date and geographic position).
 * [CEObservation](http://jvinniec.github.io/CppEphem/documentation/html/classCEObservation.html) - Represents the observed coordinates based on observer information (CEObserver) and celestial object coordinates (CECoordinates).
 
+### Executables
 Here are some descriptive links for the various executables that can be run from the command line included in this package:
 * Date conversion routines
   - [[cal2jd]]: Gregorian calendar to Julian date
