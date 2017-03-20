@@ -1,6 +1,6 @@
-#gal2obs#
+# gal2obs #
 Converts from Galactic coordinates (longitude, latitude) to observed coordinates (Altitude, Zenith angle). Altitude angle is also printed for those who prefer 'Altitude' over 'Zenith angle'. The 'apparent' Galactic longitude,latitude coordinates (resulting from atmospheric affects on the light being observed) are also provided.
-###Options###
+### Options ###
 REQUIRED OPTIONS
 
 | Long form |short|Description|
@@ -25,7 +25,7 @@ ADDITIONAL OPTIONS:
 | --xpolar      | -x | x-polar motion (default=0, best to leave alone)
 | --ypolar      | -y | y-polar motion (default=0, best to leave alone)
 
-###Example###
+### Example ###
 The following is an example for getting the observed position of the Crab nebula as observed in Times Square in New York City:  
 **Input**
 ```
