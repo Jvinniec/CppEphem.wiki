@@ -1,7 +1,7 @@
 ### Jump To:
-* [Overview](https://github.com/Jvinniec/CppEphem/wiki/planetephem#Overview)
-* [Example - Basic](http://jvinniec.github.io/CppEphem/documentation/html/planetephem_8cpp.html#Example-Basic)
-* [Example - Advanced](http://jvinniec.github.io/CppEphem/documentation/html/planetephem_8cpp.html#Overview)
+* [Overview](https://github.com/Jvinniec/CppEphem/wiki/planetephem#overview)
+* [Example - Basic](https://github.com/Jvinniec/CppEphem/wiki/planetephem#example---basic)
+* [Example - Advanced](https://github.com/Jvinniec/CppEphem/wiki/planetephem#example---advanced)
 
 # Overview
 This page outlines the executable [planetephem](http://jvinniec.github.io/CppEphem/documentation/html/planetephem_8cpp.html) that provides the ephemeris for a planet over a user specified time interval.
