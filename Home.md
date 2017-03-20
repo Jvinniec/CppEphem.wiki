@@ -1,11 +1,11 @@
 # CppEphem
 ### Definitions
 Here are links to definitions of the various [[coordinate systems]] used:
-* [CIRS]()
-* [ICRS]()
-* [Galactic]()
-* [Observed]()
-* [Ecliptic]()
+* [CIRS](https://github.com/Jvinniec/CppEphem/wiki/Coordinate-Systems#cirs)
+* [ICRS](https://github.com/Jvinniec/CppEphem/wiki/Coordinate-Systems#icrs)
+* [Galactic](https://github.com/Jvinniec/CppEphem/wiki/Coordinate-Systems#galactic)
+* [Observed](https://github.com/Jvinniec/CppEphem/wiki/Coordinate-Systems#observed)
+* [Ecliptic](https://github.com/Jvinniec/CppEphem/wiki/Coordinate-Systems#ecliptic)
 ### Class Index
 Below are some links to the various classes in this project:
 * [CEBody](http://jvinniec.github.io/CppEphem/documentation/html/classCEBody.html) - Abstract parent class for all celestial object classes:
