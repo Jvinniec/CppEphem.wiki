@@ -1,14 +1,13 @@
-#jd2mjd#
 Converts from Julian date to modified Julian date. 
 
 See [[mjd2jd]] for the reverse conversion.
 
-###USAGE###
+### USAGE ###
 ```jd2mjd <julian date>```
 
 RETURNED: Modified Julian date
 
-###Example###
+### Example ###
 The following is an example for getting the Gregorian calendar date associated with a given Julian date of 2457573.7:  
 **Input**
 ```
