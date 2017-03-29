@@ -1,12 +1,11 @@
-#cirs2gal#
 Converts from CIRS coordinates (Earth centric RA,Dec) to Galactic coordinates (longitude, latitude).
 
-###Usage###
+### Usage ###
 Called from the command line via:
 ```
 cirs2gal [options]
 ```
-###Options###
+### Options ###
 REQUIRED OPTIONS
 
 | Long form |short|Description|
@@ -21,7 +20,7 @@ ADDITIONAL OPTIONS:
 | --help        | -h | Prints help text
 | --juliandate  | -j | Julian Date for query (default=2451545.000000)
 
-###Example###
+### Example ###
 The following is an example for getting the Galactic coordinates of the Crab nebula:  
 **Input**
 ```
