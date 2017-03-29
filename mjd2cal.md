@@ -1,9 +1,8 @@
-#mjd2cal#
 Converts from modified Julian date to Gregorian calendar date (year, month, day). Note that the gregorian calendar date is in UTC time.
 
 See [[cal2mjd]] for the reverse conversion.
 
-###USAGE###
+### USAGE ###
 ```
 mjd2jd <modified julian date> <return format ID>
 ```
@@ -11,7 +10,7 @@ RETURNED: Gregorian calendar date in one of two formats:
    * Format ID = 0 : YYYYMMDD.\<date fraction>
    * Format ID = 1 : YYYY MM DD.\<day fraction>
 
-###Example###
+### Example ###
 The following is an example for getting the Gregorian calendar date with a given modified Julian date of 57573.2:  
 **Input**
 ```
