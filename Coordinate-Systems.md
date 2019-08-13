@@ -24,4 +24,4 @@ altitude = 90 - zenith
 ```
 
 ## Ecliptic
-Currently not implemented (planned though).
+Implemented as the mean barycentric ecliptic longitude and latitude. This does not take into account small perturbations from the nutation of the planet.
